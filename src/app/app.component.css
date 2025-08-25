@@ -1,0 +1,14 @@
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px   ;
+}
+li {
+    border-bottom : 1px solid #ccc;
+}
+
+.p-5 {
+    padding: 10px;
+}

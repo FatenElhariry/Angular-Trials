@@ -1,0 +1,11 @@
+<h1>Support Tickets: {{ supportTicketsCounts() }}</h1>
+@for (ticket of supportTickets(); track ticket.id) {
+    <div [class.first]="$first" [class.even]="$even" [class.odd]="$odd">
+        <h3>{{ ticket.name }}</h3>
+        <p class="email">{{ ticket.email }}</p>
+    </div>
+    <p>{{ ticket.message }}</p>
+    <p>{{ ticket.dateTime | date:'dd-MM-yyyy HH:mm:ss' }}</p>
+} @empty {
+    <p>No tickets yet</p>
+}

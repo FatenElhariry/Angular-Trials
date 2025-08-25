@@ -1,0 +1,59 @@
+
+div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+}
+:host {
+    display: block;
+    padding: .5rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+}
+h3 {
+    justify-self: flex-start;
+    display: inline-flex;
+}
+p.email {
+    color: #ccc;
+    text-transform: capitalize;
+    justify-self: flex-end;
+    display: inline-flex;
+}
+.first {
+    border-bottom: 1px solid #009f9f;
+}
+.first::after {
+    content: 'new Added';
+    color: #009f9f;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 10px;
+    position: absolute;
+    background-color: #ccc;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #009f9f;
+}
+
+.even::after {
+    content: 'even';
+    color: #009f9f;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    box-shadow: 0 0 10px 0 rgba(10, 151, 207, 0.5);
+}
+
+.odd::after {
+    content: 'odd';
+    color: #009f9f;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    box-shadow: 0 0 10px 0 rgba(10, 151, 207, 0.5);
+}

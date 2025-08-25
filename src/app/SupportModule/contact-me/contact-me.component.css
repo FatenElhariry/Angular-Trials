@@ -1,0 +1,21 @@
+:host {
+    display: flex;
+    justify-content: start;
+    padding: 1rem;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    margin: 1rem;
+}
+:host label {
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+:host input,
+:host textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 0.25rem;
+    margin-bottom: 1rem;
+
+}

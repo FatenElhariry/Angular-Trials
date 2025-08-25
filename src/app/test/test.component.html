@@ -1,0 +1,7 @@
+
+<app-header></app-header>
+<app-contact-me (supportTicketsChange)="onSupportTicketsChange($event)"></app-contact-me>
+<app-contact-list [supportTickets]="supportTickets"></app-contact-list>
+<h1>enter yout name here</h1>
+<input type="text" name="name" [(ngModel)]="name" (input)="onEnterName($event)">
+<p>{{name}}</p>

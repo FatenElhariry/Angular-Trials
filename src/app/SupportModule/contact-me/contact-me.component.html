@@ -1,0 +1,24 @@
+<form (ngSubmit)="onSubmit(nameTemplate.value, emailTemplate.value, messageTemplate.value)" #formTemplate>
+    <app-form-title title="Contact Me">
+        <label #label>test</label>
+    </app-form-title>
+    <div>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required #nameTemplate>
+    </div>
+    <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required #emailTemplate>
+       
+    </div>
+    <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required #messageTemplate></textarea>
+    </div>
+    <button type="submit" class="btn">Send</button> 
+    <!-- <app-button label="Send" type="button">
+        <span class="icon">
+            <i class="fa-solid fa-paper-plane"></i>
+        </span>
+    </app-button> -->
+</form>

@@ -1,0 +1,20 @@
+<h2>Task List</h2>
+<div>
+    <select class="form-select" >
+        <option value="all">All</option>
+        <option value="Open">Open</option>
+        <option value="Done">Done</option>
+    </select>
+</div>
+<ul>
+    @for (task of tasks; track task.id) {
+        <li>
+            <h3>{{ task.title }}</h3>
+            <p>{{ task.description }}</p>
+            <p>{{ task.status }}</p>
+        </li>
+    }
+    @empty {
+        <li>No tasks found</li>
+    }
+</ul>

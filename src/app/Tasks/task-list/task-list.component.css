@@ -1,0 +1,14 @@
+ul {
+    list-style-type: none;
+    padding: 10 px;
+    margin: 0;
+}
+
+:host{
+    width: 80%;
+    box-shadow: 0 0 2px 0 rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    justify-self: center;
+}
